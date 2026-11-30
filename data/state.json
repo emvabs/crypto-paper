@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-11-29T22:51:07Z",
+  "updated_at": "2026-11-30T03:49:24Z",
   "source": "https://eea.okx.com",
   "prices": {
-    "USDC-EUR": 0.91429,
-    "BTC-USDC": 59257.3,
-    "ETH-USDC": 1631.78,
+    "USDC-EUR": 0.91596,
+    "BTC-USDC": 60411.7,
+    "ETH-USDC": 1672.14,
     "NEAR-USDC": 5.144
   },
   "core": {
-    "total_eur": 62.61616849149249,
-    "usdc_eur": 0.91429,
+    "total_eur": 63.71876680685608,
+    "usdc_eur": 0.91596,
     "rebalance_due": null,
     "assets": [
       {
         "asset": "BTC",
         "quantity": 0.0005500242,
-        "price_eur": 54178.35681700001,
-        "value_eur": 29.799407365584976,
-        "weight": 0.475905953,
+        "price_eur": 55334.700732,
+        "value_eur": 30.435424502357716,
+        "weight": 0.477652441,
         "target": 0.5,
         "low": 0.45,
         "high": 0.55,
         "out_of_band": false,
-        "rebalance_eur": 1.508676880161269
+        "rebalance_eur": 1.4239589010703257
       },
       {
         "asset": "ETH",
         "quantity": 0.0109997293,
-        "price_eur": 1491.9201362000001,
-        "value_eur": 16.410717635419132,
-        "weight": 0.262084347,
+        "price_eur": 1531.6133544000002,
+        "value_eur": 16.847332290664966,
+        "weight": 0.264401418,
         "target": 0.3,
         "low": 0.25,
         "high": 0.35,
         "out_of_band": false,
-        "rebalance_eur": 2.3741329120286125
+        "rebalance_eur": 2.2682977513918567
       },
       {
         "asset": "USDC",
         "quantity": 17.9440259551,
-        "price_eur": 0.91429,
-        "value_eur": 16.40604349048838,
-        "weight": 0.2620097,
+        "price_eur": 0.91596,
+        "value_eur": 16.436010013833396,
+        "weight": 0.257946141,
         "target": 0.2,
         "low": 0.15,
         "high": 0.25,
         "out_of_band": true,
-        "rebalance_eur": -3.8828097921898816
+        "rebalance_eur": -3.6922566524621794
       }
     ]
   },
@@ -66,88 +66,88 @@
     "open_trades": []
   },
   "daily": {
-    "candle_date": "2026-11-28",
-    "run_at": "2026-11-29T00:08:22Z",
+    "candle_date": "2026-11-29",
+    "run_at": "2026-11-30T03:49:24Z",
     "lookback_days": 20,
     "watchlist": [
       {
         "pair": "PUMP-USDC",
-        "avg_quote_volume": 20085838.549999427,
-        "spread": 0.0007874015748030835,
-        "close": 0.00254,
-        "distance_from_high": -0.32554434413170463,
+        "avg_quote_volume": 20210438.01150314,
+        "spread": 0.0007468259895443734,
+        "close": 0.002669,
+        "distance_from_high": -0.2838744298363295,
         "breakout": false
       },
       {
         "pair": "ZEC-USDC",
-        "avg_quote_volume": 4259894.273025257,
-        "spread": 0.0006272432658465092,
-        "close": 718.55,
-        "distance_from_high": -0.4431355833688534,
+        "avg_quote_volume": 4410623.3476715,
+        "spread": 0.0006102033794881137,
+        "close": 751.63,
+        "distance_from_high": -0.39789640642773605,
         "breakout": false
       },
       {
         "pair": "XRP-USDC",
-        "avg_quote_volume": 3868670.4315060144,
-        "spread": 0.00021299254526101064,
-        "close": 0.9388,
-        "distance_from_high": -0.19650804519000353,
+        "avg_quote_volume": 3933407.275984657,
+        "spread": 0.0003174771151913625,
+        "close": 0.9387,
+        "distance_from_high": -0.16574831141130464,
         "breakout": false
       },
       {
         "pair": "SOL-USDC",
-        "avg_quote_volume": 3721034.005684257,
-        "spread": 0.00014209591474232192,
-        "close": 70.5,
-        "distance_from_high": -0.21596975088967973,
+        "avg_quote_volume": 3740097.1823807145,
+        "spread": 0.00027797081306457297,
+        "close": 71.34,
+        "distance_from_high": -0.19271245897929157,
         "breakout": false
       },
       {
         "pair": "HYPE-USDC",
-        "avg_quote_volume": 2350100.7187181143,
-        "spread": 0.0005740711210333498,
-        "close": 62.737,
-        "distance_from_high": -0.1964212521774772,
+        "avg_quote_volume": 2410439.5240428,
+        "spread": 0.0007718798242490011,
+        "close": 65.877,
+        "distance_from_high": -0.1410634192135184,
         "breakout": false
       },
       {
         "pair": "NEAR-USDC",
-        "avg_quote_volume": 1254535.135211906,
-        "spread": 0.0006752194463201296,
-        "close": 2.968,
-        "distance_from_high": -0.2212017843085804,
+        "avg_quote_volume": 1255612.4994495788,
+        "spread": 0.0006695681285570069,
+        "close": 2.959,
+        "distance_from_high": -0.2235633691944371,
         "breakout": false
       },
       {
         "pair": "DOGE-USDC",
-        "avg_quote_volume": 941433.9125767857,
-        "spread": 0.00035304501323917356,
-        "close": 0.05669,
-        "distance_from_high": -0.20812962704288318,
+        "avg_quote_volume": 908387.6678916285,
+        "spread": 0.00034602076124566063,
+        "close": 0.05742,
+        "distance_from_high": -0.18909758508685215,
         "breakout": false
       },
       {
         "pair": "TAO-USDC",
-        "avg_quote_volume": 920343.7900483285,
-        "spread": 0.0010460538993035358,
-        "close": 181.64,
-        "distance_from_high": -0.1993652752677746,
+        "avg_quote_volume": 821334.6552521143,
+        "spread": 0.0008062998898057122,
+        "close": 185.32,
+        "distance_from_high": -0.1811232380363219,
         "breakout": false
       },
       {
         "pair": "LINK-USDC",
-        "avg_quote_volume": 723765.5885152429,
-        "spread": 0.00033217073575819234,
-        "close": 9.042,
-        "distance_from_high": -0.1644797634448345,
+        "avg_quote_volume": 745399.3579314714,
+        "spread": 0.0004353978447806203,
+        "close": 9.145,
+        "distance_from_high": -0.154649657977445,
         "breakout": false
       },
       {
         "pair": "SUI-USDC",
-        "avg_quote_volume": 722947.2056227142,
-        "spread": 0.0006112469437652138,
-        "close": 0.6544,
-        "distance_from_high": -0.24677716390423576,
+        "avg_quote_volume": 686116.2980661716,
+        "spread": 0.0007607455306199238,
+        "close": 0.6559,
+        "distance_from_high": -0.24505064456721914,
         "breakout": false
       }
     ],
@@ -156,13 +156,18 @@
       "enabled": false,
       "pair": "BTC-USDC",
       "sma_days": 200,
-      "sma": 71719.70150000002,
-      "close": 59329.9,
+      "sma": 71623.24800000002,
+      "close": 59957.2,
       "allows_entries": null
     }
   },
   "problems": [],
   "recent_alerts": [
+    {
+      "time": "2026-11-30T03:49:24Z",
+      "key": "heartbeat:2026-11-30",
+      "text": "✅ Daily check-in: the job is running.\nCore 63.72 € · Satellite 19.44 € · open trades 0"
+    },
     {
       "time": "2026-11-29T00:08:22Z",
       "key": "heartbeat:2026-11-29",
@@ -257,11 +262,6 @@
       "time": "2026-11-12T03:27:42Z",
       "key": "heartbeat:2026-11-12",
       "text": "✅ Daily check-in: the job is running.\nCore 73.19 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-11-11T01:27:33Z",
-      "key": "heartbeat:2026-11-11",
-      "text": "✅ Daily check-in: the job is running.\nCore 72.46 € · Satellite 19.44 € · open trades 0"
     }
   ],
   "pending_alerts": 0
