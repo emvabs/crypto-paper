@@ -63,26 +63,11 @@
     "heartbeat:2026-11-30": "2026-11-30T03:49:24Z",
     "heartbeat:2026-12-01": "2026-12-01T05:13:25Z",
     "heartbeat:2026-12-02": "2026-12-02T21:34:27Z",
-    "heartbeat:2026-12-03": "2026-12-03T21:08:51Z"
+    "heartbeat:2026-12-03": "2026-12-03T21:08:51Z",
+    "heartbeat:2026-12-04": "2026-12-04T10:41:40Z"
   },
-  "pending": [
-    {
-      "key": "drift:BTC+USDC",
-      "text": "⚖️ Core drift\nBTC at 44.6% (band 45.0%–55.0%, target 50.0%)\nUSDC at 27.9% (band 15.0%–25.0%, target 20.0%)\nCore value 59.40 €. To return to target: BTC buy 3.22 €, ETH buy 1.49 €, USDC sell 4.72 €.",
-      "condition": true
-    }
-  ],
+  "pending": [],
   "history": [
-    {
-      "time": "2026-10-17T00:42:16Z",
-      "key": "heartbeat:2026-10-17",
-      "text": "✅ Daily check-in: the job is running.\nCore 79.54 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-10-18T00:42:04Z",
-      "key": "heartbeat:2026-10-18",
-      "text": "✅ Daily check-in: the job is running.\nCore 79.35 € · Satellite 19.44 € · open trades 0"
-    },
     {
       "time": "2026-10-19T00:43:15Z",
       "key": "heartbeat:2026-10-19",
@@ -322,6 +307,16 @@
       "time": "2026-12-03T21:08:51Z",
       "key": "heartbeat:2026-12-03",
       "text": "✅ Daily check-in: the job is running.\nCore 59.40 € · Satellite 19.44 € · open trades 0"
+    },
+    {
+      "time": "2026-12-04T10:41:40Z",
+      "key": "drift:BTC+USDC",
+      "text": "⚖️ Core drift\nBTC at 44.6% (band 45.0%–55.0%, target 50.0%)\nUSDC at 27.9% (band 15.0%–25.0%, target 20.0%)\nCore value 59.40 €. To return to target: BTC buy 3.22 €, ETH buy 1.49 €, USDC sell 4.72 €."
+    },
+    {
+      "time": "2026-12-04T10:41:40Z",
+      "key": "heartbeat:2026-12-04",
+      "text": "✅ Daily check-in: the job is running.\nCore 58.88 € · Satellite 19.44 € · open trades 0"
     }
   ]
 }
