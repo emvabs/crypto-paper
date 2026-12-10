@@ -69,15 +69,11 @@
     "heartbeat:2026-12-06": "2026-12-06T00:54:46Z",
     "heartbeat:2026-12-07": "2026-12-07T04:42:10Z",
     "heartbeat:2026-12-08": "2026-12-08T05:23:25Z",
-    "heartbeat:2026-12-09": "2026-12-09T02:31:43Z"
+    "heartbeat:2026-12-09": "2026-12-09T02:31:43Z",
+    "heartbeat:2026-12-10": "2026-12-10T05:55:23Z"
   },
   "pending": [],
   "history": [
-    {
-      "time": "2026-10-24T00:07:51Z",
-      "key": "heartbeat:2026-10-24",
-      "text": "✅ Daily check-in: the job is running.\nCore 79.24 € · Satellite 19.44 € · open trades 0"
-    },
     {
       "time": "2026-10-25T01:32:22Z",
       "key": "heartbeat:2026-10-25",
@@ -322,6 +318,11 @@
       "time": "2026-12-09T02:31:43Z",
       "key": "heartbeat:2026-12-09",
       "text": "✅ Daily check-in: the job is running.\nCore 54.82 € · Satellite 19.44 € · open trades 0"
+    },
+    {
+      "time": "2026-12-10T05:55:23Z",
+      "key": "heartbeat:2026-12-10",
+      "text": "✅ Daily check-in: the job is running.\nCore 56.02 € · Satellite 19.44 € · open trades 0"
     }
   ]
 }
