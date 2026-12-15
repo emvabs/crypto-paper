@@ -74,9 +74,16 @@
     "heartbeat:2026-12-11": "2026-12-11T11:45:37Z",
     "heartbeat:2026-12-12": "2026-12-12T04:34:17Z",
     "heartbeat:2026-12-13": "2026-12-13T08:29:33Z",
-    "heartbeat:2026-12-14": "2026-12-14T00:05:01Z"
+    "heartbeat:2026-12-14": "2026-12-14T00:05:01Z",
+    "heartbeat:2026-12-15": "2026-12-15T11:20:49Z"
   },
-  "pending": [],
+  "pending": [
+    {
+      "key": "heartbeat:2026-12-15",
+      "text": "✅ Daily check-in: the job is running.\nCore 54.09 € · Satellite 19.44 € · open trades 0",
+      "condition": false
+    }
+  ],
   "history": [
     {
       "time": "2026-10-29T00:48:35Z",
