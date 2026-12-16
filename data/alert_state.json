@@ -75,26 +75,11 @@
     "heartbeat:2026-12-12": "2026-12-12T04:34:17Z",
     "heartbeat:2026-12-13": "2026-12-13T08:29:33Z",
     "heartbeat:2026-12-14": "2026-12-14T00:05:01Z",
-    "heartbeat:2026-12-15": "2026-12-15T11:20:49Z"
+    "heartbeat:2026-12-15": "2026-12-15T11:20:49Z",
+    "heartbeat:2026-12-16": "2026-12-16T05:06:02Z"
   },
-  "pending": [
-    {
-      "key": "heartbeat:2026-12-15",
-      "text": "✅ Daily check-in: the job is running.\nCore 54.09 € · Satellite 19.44 € · open trades 0",
-      "condition": false
-    }
-  ],
+  "pending": [],
   "history": [
-    {
-      "time": "2026-10-29T00:48:35Z",
-      "key": "heartbeat:2026-10-29",
-      "text": "✅ Daily check-in: the job is running.\nCore 79.42 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-10-30T02:52:35Z",
-      "key": "breakout:HYPE-USDC:2026-10-29",
-      "text": "🚀 Breakout — HYPE-USDC\nClosed 88.859 on 2026-10-29, above its 20-day high 88.028.\nSuggested paper entry: 5.00 € near 88.859\nStop 81.7503 · T1 97.7449 · T2 106.63\nOpen slots: 3 of 3. Log it in paper_trades.csv to track it."
-    },
     {
       "time": "2026-10-30T02:52:35Z",
       "key": "heartbeat:2026-10-30",
@@ -334,6 +319,16 @@
       "time": "2026-12-14T00:05:01Z",
       "key": "heartbeat:2026-12-14",
       "text": "✅ Daily check-in: the job is running.\nCore 55.92 € · Satellite 19.44 € · open trades 0"
+    },
+    {
+      "time": "2026-12-16T05:06:02Z",
+      "key": "heartbeat:2026-12-15",
+      "text": "✅ Daily check-in: the job is running.\nCore 54.09 € · Satellite 19.44 € · open trades 0"
+    },
+    {
+      "time": "2026-12-16T05:06:02Z",
+      "key": "heartbeat:2026-12-16",
+      "text": "✅ Daily check-in: the job is running.\nCore 54.25 € · Satellite 19.44 € · open trades 0"
     }
   ]
 }
