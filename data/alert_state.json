@@ -79,25 +79,13 @@
     "heartbeat:2026-12-16": "2026-12-16T05:06:02Z",
     "heartbeat:2026-12-17": "2026-12-17T03:11:01Z",
     "heartbeat:2026-12-18": "2026-12-18T05:05:10Z",
-    "heartbeat:2026-12-19": "2026-12-19T04:56:49Z"
+    "heartbeat:2026-12-19": "2026-12-19T04:56:49Z",
+    "breakout:CT-USDC:2026-12-19": "2026-12-20T01:23:44Z",
+    "breakout:PEPE-USDC:2026-12-19": "2026-12-20T01:23:44Z",
+    "heartbeat:2026-12-20": "2026-12-20T01:23:44Z"
   },
   "pending": [],
   "history": [
-    {
-      "time": "2026-11-02T01:46:25Z",
-      "key": "heartbeat:2026-11-02",
-      "text": "✅ Daily check-in: the job is running.\nCore 77.34 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-11-03T01:20:56Z",
-      "key": "heartbeat:2026-11-03",
-      "text": "✅ Daily check-in: the job is running.\nCore 76.17 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-11-04T01:44:01Z",
-      "key": "heartbeat:2026-11-04",
-      "text": "✅ Daily check-in: the job is running.\nCore 75.57 € · Satellite 19.44 € · open trades 0"
-    },
     {
       "time": "2026-11-05T02:34:53Z",
       "key": "heartbeat:2026-11-05",
@@ -332,6 +320,21 @@
       "time": "2026-12-19T04:56:49Z",
       "key": "heartbeat:2026-12-19",
       "text": "✅ Daily check-in: the job is running.\nCore 57.04 € · Satellite 19.44 € · open trades 0"
+    },
+    {
+      "time": "2026-12-20T01:23:44Z",
+      "key": "breakout:CT-USDC:2026-12-19",
+      "text": "🚀 Breakout — CT-USDC\nClosed 0.15304 on 2026-12-19, above its 20-day high 0.15237.\nSuggested paper entry: 5.00 € near 0.15304\nStop 0.140797 · T1 0.168344 · T2 0.183648\nOpen slots: 3 of 3. Log it in paper_trades.csv to track it."
+    },
+    {
+      "time": "2026-12-20T01:23:44Z",
+      "key": "breakout:PEPE-USDC:2026-12-19",
+      "text": "🚀 Breakout — PEPE-USDC\nClosed 4.1331e-06 on 2026-12-19, above its 20-day high 3.9816e-06.\nSuggested paper entry: 5.00 € near 4.1331e-06\nStop 3.80245e-06 · T1 4.54641e-06 · T2 4.95972e-06\nOpen slots: 3 of 3. Log it in paper_trades.csv to track it."
+    },
+    {
+      "time": "2026-12-20T01:23:44Z",
+      "key": "heartbeat:2026-12-20",
+      "text": "✅ Daily check-in: the job is running.\nCore 57.13 € · Satellite 19.44 € · open trades 0"
     }
   ]
 }
