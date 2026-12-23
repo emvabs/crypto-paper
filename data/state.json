@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-23T09:18:54Z",
+  "updated_at": "2026-12-23T16:44:45Z",
   "source": "https://eea.okx.com",
   "prices": {
-    "USDC-EUR": 0.93509,
-    "BTC-USDC": 47320.9,
-    "ETH-USDC": 1522.45,
+    "USDC-EUR": 0.937,
+    "BTC-USDC": 46768.6,
+    "ETH-USDC": 1503.28,
     "NEAR-USDC": 5.144
   },
   "core": {
-    "total_eur": 56.776985372436215,
-    "usdc_eur": 0.93509,
+    "total_eur": 56.41073648583259,
+    "usdc_eur": 0.937,
     "rebalance_due": null,
     "assets": [
       {
         "asset": "BTC",
         "quantity": 0.0005500242,
-        "price_eur": 44249.300381,
-        "value_eur": 24.338186042619224,
-        "weight": 0.42866288,
+        "price_eur": 43822.1782,
+        "value_eur": 24.103258506712443,
+        "weight": 0.427281401,
         "target": 0.5,
         "low": 0.45,
         "high": 0.55,
         "out_of_band": true,
-        "rebalance_eur": 4.050306643598883
+        "rebalance_eur": 4.102109736203849
       },
       {
         "asset": "ETH",
         "quantity": 0.0109997293,
-        "price_eur": 1423.6277705,
-        "value_eur": 15.659520099462526,
-        "weight": 0.27580753,
+        "price_eur": 1408.57336,
+        "value_eur": 15.493925659191449,
+        "weight": 0.274662708,
         "target": 0.3,
         "low": 0.25,
         "high": 0.35,
         "out_of_band": false,
-        "rebalance_eur": 1.3735755122683369
+        "rebalance_eur": 1.429295286558326
       },
       {
         "asset": "USDC",
         "quantity": 17.9440259551,
-        "price_eur": 0.93509,
-        "value_eur": 16.779279230354458,
-        "weight": 0.29552959,
+        "price_eur": 0.937,
+        "value_eur": 16.8135523199287,
+        "weight": 0.298055891,
         "target": 0.2,
         "low": 0.15,
         "high": 0.25,
         "out_of_band": true,
-        "rebalance_eur": -5.423882155867213
+        "rebalance_eur": -5.531405022762182
       }
     ]
   },
