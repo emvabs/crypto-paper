@@ -85,20 +85,12 @@
     "heartbeat:2026-12-20": "2026-12-20T01:23:44Z",
     "breakout:CT-USDC:2026-12-20": "2026-12-21T05:19:34Z",
     "heartbeat:2026-12-21": "2026-12-21T05:19:34Z",
-    "heartbeat:2026-12-22": "2026-12-22T02:54:19Z"
+    "heartbeat:2026-12-22": "2026-12-22T02:54:19Z",
+    "breakout:HYPE-USDC:2026-12-22": "2026-12-23T02:51:37Z",
+    "heartbeat:2026-12-23": "2026-12-23T02:51:37Z"
   },
   "pending": [],
   "history": [
-    {
-      "time": "2026-11-08T02:45:53Z",
-      "key": "heartbeat:2026-11-08",
-      "text": "✅ Daily check-in: the job is running.\nCore 75.45 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-11-09T00:00:02Z",
-      "key": "heartbeat:2026-11-09",
-      "text": "✅ Daily check-in: the job is running.\nCore 73.98 € · Satellite 19.44 € · open trades 0"
-    },
     {
       "time": "2026-11-10T00:13:04Z",
       "key": "heartbeat:2026-11-10",
@@ -338,6 +330,16 @@
       "time": "2026-12-22T02:54:19Z",
       "key": "heartbeat:2026-12-22",
       "text": "✅ Daily check-in: the job is running.\nCore 55.63 € · Satellite 19.44 € · open trades 0"
+    },
+    {
+      "time": "2026-12-23T02:51:37Z",
+      "key": "breakout:HYPE-USDC:2026-12-22",
+      "text": "🚀 Breakout — HYPE-USDC\nClosed 68.451 on 2026-12-22, above its 20-day high 68.338.\nSuggested paper entry: 5.00 € near 68.451\nStop 62.9749 · T1 75.2961 · T2 82.1412\nOpen slots: 3 of 3. Log it in paper_trades.csv to track it."
+    },
+    {
+      "time": "2026-12-23T02:51:37Z",
+      "key": "heartbeat:2026-12-23",
+      "text": "✅ Daily check-in: the job is running.\nCore 56.67 € · Satellite 19.44 € · open trades 0"
     }
   ]
 }
