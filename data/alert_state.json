@@ -91,20 +91,12 @@
     "heartbeat:2026-12-24": "2026-12-24T01:59:07Z",
     "breakout:HYPE-USDC:2026-12-24": "2026-12-25T01:27:16Z",
     "heartbeat:2026-12-25": "2026-12-25T01:27:16Z",
-    "heartbeat:2026-12-26": "2026-12-26T01:04:03Z"
+    "heartbeat:2026-12-26": "2026-12-26T01:04:03Z",
+    "breakout:TAO-USDC:2026-12-26": "2026-12-27T01:59:30Z",
+    "heartbeat:2026-12-27": "2026-12-27T01:59:30Z"
   },
   "pending": [],
   "history": [
-    {
-      "time": "2026-11-14T01:43:25Z",
-      "key": "heartbeat:2026-11-14",
-      "text": "✅ Daily check-in: the job is running.\nCore 69.68 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-11-15T03:13:56Z",
-      "key": "heartbeat:2026-11-15",
-      "text": "✅ Daily check-in: the job is running.\nCore 67.24 € · Satellite 19.44 € · open trades 0"
-    },
     {
       "time": "2026-11-16T02:14:41Z",
       "key": "heartbeat:2026-11-16",
@@ -344,6 +336,16 @@
       "time": "2026-12-26T01:04:03Z",
       "key": "heartbeat:2026-12-26",
       "text": "✅ Daily check-in: the job is running.\nCore 58.77 € · Satellite 19.44 € · open trades 0"
+    },
+    {
+      "time": "2026-12-27T01:59:30Z",
+      "key": "breakout:TAO-USDC:2026-12-26",
+      "text": "🚀 Breakout — TAO-USDC\nClosed 185.55 on 2026-12-26, above its 20-day high 182.71.\nSuggested paper entry: 5.00 € near 185.55\nStop 170.71 · T1 204.11 · T2 222.66\nOpen slots: 3 of 3. Log it in paper_trades.csv to track it."
+    },
+    {
+      "time": "2026-12-27T01:59:30Z",
+      "key": "heartbeat:2026-12-27",
+      "text": "✅ Daily check-in: the job is running.\nCore 58.32 € · Satellite 19.44 € · open trades 0"
     }
   ]
 }
