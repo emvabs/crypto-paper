@@ -93,20 +93,12 @@
     "heartbeat:2026-12-25": "2026-12-25T01:27:16Z",
     "heartbeat:2026-12-26": "2026-12-26T01:04:03Z",
     "breakout:TAO-USDC:2026-12-26": "2026-12-27T01:59:30Z",
-    "heartbeat:2026-12-27": "2026-12-27T01:59:30Z"
+    "heartbeat:2026-12-27": "2026-12-27T01:59:30Z",
+    "breakout:PUMP-USDC:2026-12-27": "2026-12-28T00:01:25Z",
+    "heartbeat:2026-12-28": "2026-12-28T00:01:25Z"
   },
   "pending": [],
   "history": [
-    {
-      "time": "2026-11-16T02:14:41Z",
-      "key": "heartbeat:2026-11-16",
-      "text": "✅ Daily check-in: the job is running.\nCore 66.87 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-11-17T02:59:31Z",
-      "key": "heartbeat:2026-11-17",
-      "text": "✅ Daily check-in: the job is running.\nCore 66.67 € · Satellite 19.44 € · open trades 0"
-    },
     {
       "time": "2026-11-18T02:22:19Z",
       "key": "heartbeat:2026-11-18",
@@ -346,6 +338,16 @@
       "time": "2026-12-27T01:59:30Z",
       "key": "heartbeat:2026-12-27",
       "text": "✅ Daily check-in: the job is running.\nCore 58.32 € · Satellite 19.44 € · open trades 0"
+    },
+    {
+      "time": "2026-12-28T00:01:25Z",
+      "key": "breakout:PUMP-USDC:2026-12-27",
+      "text": "🚀 Breakout — PUMP-USDC\nClosed 0.003351 on 2026-12-27, above its 20-day high 0.003273.\nSuggested paper entry: 5.00 € near 0.003351\nStop 0.00308292 · T1 0.0036861 · T2 0.0040212\nOpen slots: 3 of 3. Log it in paper_trades.csv to track it."
+    },
+    {
+      "time": "2026-12-28T00:01:25Z",
+      "key": "heartbeat:2026-12-28",
+      "text": "✅ Daily check-in: the job is running.\nCore 58.26 € · Satellite 19.44 € · open trades 0"
     }
   ]
 }
