@@ -95,15 +95,11 @@
     "breakout:TAO-USDC:2026-12-26": "2026-12-27T01:59:30Z",
     "heartbeat:2026-12-27": "2026-12-27T01:59:30Z",
     "breakout:PUMP-USDC:2026-12-27": "2026-12-28T00:01:25Z",
-    "heartbeat:2026-12-28": "2026-12-28T00:01:25Z"
+    "heartbeat:2026-12-28": "2026-12-28T00:01:25Z",
+    "heartbeat:2026-12-29": "2026-12-29T00:41:24Z"
   },
   "pending": [],
   "history": [
-    {
-      "time": "2026-11-18T02:22:19Z",
-      "key": "heartbeat:2026-11-18",
-      "text": "✅ Daily check-in: the job is running.\nCore 66.54 € · Satellite 19.44 € · open trades 0"
-    },
     {
       "time": "2026-11-19T01:17:12Z",
       "key": "heartbeat:2026-11-19",
@@ -348,6 +344,11 @@
       "time": "2026-12-28T00:01:25Z",
       "key": "heartbeat:2026-12-28",
       "text": "✅ Daily check-in: the job is running.\nCore 58.26 € · Satellite 19.44 € · open trades 0"
+    },
+    {
+      "time": "2026-12-29T00:41:24Z",
+      "key": "heartbeat:2026-12-29",
+      "text": "✅ Daily check-in: the job is running.\nCore 58.28 € · Satellite 19.44 € · open trades 0"
     }
   ]
 }
