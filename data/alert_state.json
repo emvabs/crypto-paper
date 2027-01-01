@@ -100,35 +100,15 @@
     "breakout:ZEC-USDC:2026-12-29": "2026-12-30T02:47:50Z",
     "heartbeat:2026-12-30": "2026-12-30T02:47:50Z",
     "breakout:ZEC-USDC:2026-12-30": "2026-12-31T03:38:11Z",
-    "heartbeat:2026-12-31": "2026-12-31T03:38:11Z"
+    "heartbeat:2026-12-31": "2026-12-31T03:38:11Z",
+    "rebalance:2027-01": "2027-01-01T00:23:01Z",
+    "breakout:ZEC-USDC:2026-12-31": "2027-01-01T00:23:01Z",
+    "breakout:PUMP-USDC:2026-12-31": "2027-01-01T00:23:01Z",
+    "breakout:STRK-USDC:2026-12-31": "2027-01-01T00:23:01Z",
+    "heartbeat:2027-01-01": "2027-01-01T00:23:01Z"
   },
   "pending": [],
   "history": [
-    {
-      "time": "2026-11-22T03:26:30Z",
-      "key": "heartbeat:2026-11-22",
-      "text": "✅ Daily check-in: the job is running.\nCore 62.82 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-11-23T00:27:17Z",
-      "key": "heartbeat:2026-11-23",
-      "text": "✅ Daily check-in: the job is running.\nCore 64.25 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-11-24T04:50:51Z",
-      "key": "heartbeat:2026-11-24",
-      "text": "✅ Daily check-in: the job is running.\nCore 64.05 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-11-25T08:17:58Z",
-      "key": "heartbeat:2026-11-25",
-      "text": "✅ Daily check-in: the job is running.\nCore 62.49 € · Satellite 19.44 € · open trades 0"
-    },
-    {
-      "time": "2026-11-26T01:58:00Z",
-      "key": "heartbeat:2026-11-26",
-      "text": "✅ Daily check-in: the job is running.\nCore 63.92 € · Satellite 19.44 € · open trades 0"
-    },
     {
       "time": "2026-11-27T02:45:41Z",
       "key": "heartbeat:2026-11-27",
@@ -353,6 +333,31 @@
       "time": "2026-12-31T03:38:11Z",
       "key": "heartbeat:2026-12-31",
       "text": "✅ Daily check-in: the job is running.\nCore 60.48 € · Satellite 19.44 € · open trades 0"
+    },
+    {
+      "time": "2027-01-01T00:23:01Z",
+      "key": "rebalance:2027-01",
+      "text": "🗓️ Quarterly rebalance due (2027-01). Core value 59.52 €.\nTo return to target: BTC buy 3.98 €, ETH buy 1.16 €, USDC sell 5.14 €."
+    },
+    {
+      "time": "2027-01-01T00:23:01Z",
+      "key": "breakout:ZEC-USDC:2026-12-31",
+      "text": "🚀 Breakout — ZEC-USDC\nClosed 1,011.42 on 2026-12-31, above its 20-day high 992.72.\nSuggested paper entry: 5.00 € near 1,011.42\nStop 930.51 · T1 1,112.56 · T2 1,213.70\nOpen slots: 3 of 3. Log it in paper_trades.csv to track it."
+    },
+    {
+      "time": "2027-01-01T00:23:01Z",
+      "key": "breakout:PUMP-USDC:2026-12-31",
+      "text": "🚀 Breakout — PUMP-USDC\nClosed 0.003681 on 2026-12-31, above its 20-day high 0.003595.\nSuggested paper entry: 5.00 € near 0.003681\nStop 0.00338652 · T1 0.0040491 · T2 0.0044172\nOpen slots: 3 of 3. Log it in paper_trades.csv to track it."
+    },
+    {
+      "time": "2027-01-01T00:23:01Z",
+      "key": "breakout:STRK-USDC:2026-12-31",
+      "text": "🚀 Breakout — STRK-USDC\nClosed 0.07728 on 2026-12-31, above its 20-day high 0.0748.\nSuggested paper entry: 5.00 € near 0.07728\nStop 0.0710976 · T1 0.085008 · T2 0.092736\nOpen slots: 3 of 3. Log it in paper_trades.csv to track it."
+    },
+    {
+      "time": "2027-01-01T00:23:01Z",
+      "key": "heartbeat:2027-01-01",
+      "text": "✅ Daily check-in: the job is running.\nCore 59.52 € · Satellite 19.44 € · open trades 0"
     }
   ]
 }
